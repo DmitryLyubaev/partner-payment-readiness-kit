@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "status": "BLOCKED",
+  "scope": "synthetic",
+  "businessDate": "2026-12-09",
+  "currency": "AUD",
+  "processorNetMinor": 17500,
+  "merchantNetMinor": 17500,
+  "aggregatesMatch": true,
+  "orders": [
+    {
+      "orderId": "ORDER-A",
+      "processorNetMinor": 7500,
+      "merchantNetMinor": 10000
+    },
+    {
+      "orderId": "ORDER-B",
+      "processorNetMinor": 10000,
+      "merchantNetMinor": 7500
+    }
+  ],
+  "issues": [
+    {
+      "code": "order_mismatch",
+      "detail": "Reference REF-01 belongs on ORDER-A and is posted to ORDER-B in the merchant export.",
+      "reference": "REF-01",
+      "processorOrderId": "ORDER-A",
+      "merchantOrderId": "ORDER-B"
+    }
+  ]
+}

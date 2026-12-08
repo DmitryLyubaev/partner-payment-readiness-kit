@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "businessDate": "2026-12-09",
+  "currency": "AUD",
+  "transactions": [
+    { "reference": "CAP-A", "orderId": "ORDER-A", "type": "capture", "amountMinor": 10000 },
+    { "reference": "CAP-B", "orderId": "ORDER-B", "type": "capture", "amountMinor": 10000 },
+    { "reference": "REF-01", "orderId": "ORDER-A", "type": "refund", "amountMinor": 2500 }
+  ]
+}

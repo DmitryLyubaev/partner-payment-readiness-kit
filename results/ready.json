@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "status": "READY",
+  "scope": "synthetic",
+  "businessDate": "2026-12-09",
+  "currency": "AUD",
+  "processorNetMinor": 17500,
+  "merchantNetMinor": 17500,
+  "aggregatesMatch": true,
+  "orders": [
+    {
+      "orderId": "ORDER-A",
+      "processorNetMinor": 7500,
+      "merchantNetMinor": 7500
+    },
+    {
+      "orderId": "ORDER-B",
+      "processorNetMinor": 10000,
+      "merchantNetMinor": 10000
+    }
+  ],
+  "issues": []
+}
